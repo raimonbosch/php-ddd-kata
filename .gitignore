@@ -1,0 +1,6 @@
+vendor
+public/cache
+logs
+.DS_Store
+.phpunit.result.cache
+launch.json

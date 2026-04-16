@@ -1,0 +1,87 @@
+services:
+  fpm.kata:
+    build: .
+    container_name: fpm.kata
+    volumes:
+      - .:/var/www/html
+      #- vendor_data:/var/www/html/vendor
+      - ./logs:/var/www/html/logs
+      - ./php-fpm-override.conf:/etc/php/8.3/fpm/pool.d/z-override.conf
+    expose:
+      - "9000"
+    environment:
+      - PHP_FPM_LOG_LEVEL=debug
+      - APP_ENV=dev
+      - REDIS_HOST=redis.kata
+      - PHP_OPCACHE_ENABLE=0
+    depends_on:
+      - redis.kata
+      - composer.kata
+    command: ["php-fpm8.3", "-F", "-O"]
+
+  caddy.kata:
+    image: caddy:latest
+    container_name: caddy.kata
+    platform: linux/arm64 
+    restart: always
+    ports:
+      - "8082:80"
+      - "8443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - .:/var/www/html
+      - caddy_data:/data
+      - caddy_config:/config
+      - ./logs:/var/log/caddy
+    depends_on:
+      - fpm.kata
+
+  solr.kata:
+    image: solr:9.4
+    container_name: solr.kata
+    ports:
+      - "8984:8983"
+    volumes:
+      - solr_data:/var/solr
+    command:
+      - solr-precreate
+      - schemaless_index
+    restart: always
+
+  solr-indexer.kata:
+    build: .
+    container_name: solr-indexer.kata
+    volumes:
+      - .:/var/www/html
+    command: ["php", "bin/console.php", "IndexSearchEngineCommandWorker"]
+    depends_on:
+      - redis.kata
+      - fpm.kata
+      - composer.kata
+  
+  composer.kata:
+    build: .
+    container_name: composer.kata
+    volumes:
+      - .:/var/www/html
+    command: ["composer", "install", "--no-interaction", "--optimize-autoloader"]
+
+  redis.kata:
+    image: redis:alpine
+    container_name: redis.kata
+    platform: linux/arm64 
+    restart: always
+  
+  stress-test.kata:
+    build: .
+    container_name: stress-test.kata
+    profiles: ["tools"]
+    volumes:
+      - .:/var/www/html
+    command: ["python3", "bin/stress_test.py", "-f", "tests/Datasets/stress-test.json", "-t", "5", "-i", "10", "-d", "5"]
+
+volumes:
+  #vendor_data:
+  caddy_data:
+  caddy_config:
+  solr_data:

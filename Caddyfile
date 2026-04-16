@@ -1,0 +1,17 @@
+:80 {
+    root * /var/www/html/public
+
+    @static {
+        path /favicon.ico /images/* /assets/*
+    }
+
+    handle @static {
+        header Cache-Control "public, max-age=2592000, immutable"
+        file_server
+    }
+
+    handle {
+        php_fastcgi fpm.kata:9000
+        file_server
+    }
+}

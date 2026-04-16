@@ -1,0 +1,25 @@
+{
+    "name": "raimon.bosch/events-kata",
+    "description": "A PHP project to handle events with DDD structure.",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "league/plates": "^3.6",
+        "ext-redis": "*",
+        "ext-pdo": "*",
+        "ext-simplexml": "*",
+        "ext-libxml": "*",
+        "solarium/solarium": "^6.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/",
+            "AppTest\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "ext-redis": "*",
+        "jetbrains/phpstorm-stubs": "^2025.3",
+        "phpunit/phpunit": "^12"
+    }
+}
