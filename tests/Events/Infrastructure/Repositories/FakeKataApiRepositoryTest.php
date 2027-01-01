@@ -17,7 +17,7 @@ class FakeKataApiRepositoryTest extends TestCase
         $repository = new FakeKataApiRepository(0, static fn (): bool => false);
         $events = $repository->getEvents();
 
-        $this->assertCount(3, $events);
+        $this->assertCount(100, $events);
         $this->assertContainsOnlyInstancesOf(Event::class, $events);
 
         $this->assertSame('evt-9041', $events[0]->eventId());
@@ -66,7 +66,7 @@ class FakeKataApiRepositoryTest extends TestCase
     {
         $repository = new FakeKataApiRepository(0, static fn (): bool => false);
 
-        $this->assertCount(3, $repository->getEvents());
+        $this->assertCount(100, $repository->getEvents());
     }
 
     public function testItRejectsNegativeLatency(): void

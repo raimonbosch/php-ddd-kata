@@ -1,0 +1,5700 @@
+{
+  "items": [
+    {
+      "external_id": "evt-9041",
+      "title": "Harbor Jazz Quartet",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-101",
+          "window": {
+            "start": "2026-06-15T20:00:00Z",
+            "end": "2026-06-15T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-10T09:00:00Z",
+            "closes_at": "2026-06-15T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-1",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-2",
+              "label": "Balcony",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-3",
+              "label": "Front Row",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 40,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9042",
+      "title": "Midnight Comedy Lab",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-201",
+          "window": {
+            "start": "2026-03-12T21:00:00Z",
+            "end": "2026-03-12T22:30:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-01T10:00:00Z",
+            "closes_at": "2026-03-12T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-4",
+              "label": "Standard",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 95,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-202",
+          "window": {
+            "start": "2026-03-13T21:00:00Z",
+            "end": "2026-03-13T22:30:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-01T10:00:00Z",
+            "closes_at": "2026-03-13T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-5",
+              "label": "Standard",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 95,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9043",
+      "title": "Indie Synth Night",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-301",
+          "window": {
+            "start": "2026-09-20T21:30:00Z",
+            "end": "2026-09-20T23:30:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-04-01T08:00:00Z",
+            "closes_at": "2026-09-20T21:00:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-6",
+              "label": "Floor",
+              "price_cents": 3200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-7",
+              "label": "VIP Deck",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9044",
+      "title": "Midnight Jazz Session #4",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-41",
+          "window": {
+            "start": "2026-05-27T18:00:00Z",
+            "end": "2026-05-27T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-23T18:00:00Z",
+            "closes_at": "2026-05-27T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-8",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9045",
+      "title": "Midnight Indie Live #5",
+      "channel": "partner",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-51",
+          "window": {
+            "start": "2027-08-02T19:00:00Z",
+            "end": "2027-08-02T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-04-11T19:00:00Z",
+            "closes_at": "2027-08-02T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-9",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-10",
+              "label": "VIP",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-52",
+          "window": {
+            "start": "2027-08-03T19:00:00Z",
+            "end": "2027-08-03T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-15T19:00:00Z",
+            "closes_at": "2027-08-03T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-11",
+              "label": "General",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-12",
+              "label": "Front Row",
+              "price_cents": 4700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9046",
+      "title": "Urban Jazz Session #6",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-61",
+          "window": {
+            "start": "2027-01-27T18:00:00Z",
+            "end": "2027-01-27T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-21T18:00:00Z",
+            "closes_at": "2027-01-27T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-13",
+              "label": "Balcony",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-14",
+              "label": "Stalls",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-15",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9047",
+      "title": "Midnight Vinyl Night #7",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-71",
+          "window": {
+            "start": "2027-01-13T19:00:00Z",
+            "end": "2027-01-13T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-30T19:00:00Z",
+            "closes_at": "2027-01-13T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-16",
+              "label": "General",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-17",
+              "label": "Stalls",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-72",
+          "window": {
+            "start": "2027-01-14T19:00:00Z",
+            "end": "2027-01-14T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-18T19:00:00Z",
+            "closes_at": "2027-01-14T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-18",
+              "label": "Balcony",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-19",
+              "label": "General",
+              "price_cents": 2400,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-20",
+              "label": "VIP",
+              "price_cents": 2800,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9048",
+      "title": "Nordic Indie Live #8",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-81",
+          "window": {
+            "start": "2027-10-25T21:00:00Z",
+            "end": "2027-10-25T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-08-23T21:00:00Z",
+            "closes_at": "2027-10-25T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-21",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-22",
+              "label": "Balcony",
+              "price_cents": 4300,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-23",
+              "label": "VIP",
+              "price_cents": 6500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9049",
+      "title": "Acoustic Stand-Up Showcase #9",
+      "channel": "private",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-91",
+          "window": {
+            "start": "2027-03-13T22:00:00Z",
+            "end": "2027-03-13T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-24T22:00:00Z",
+            "closes_at": "2027-03-13T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-24",
+              "label": "Front Row",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-25",
+              "label": "Balcony",
+              "price_cents": 2400,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9050",
+      "title": "Nordic Stand-Up Showcase #10",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-101",
+          "window": {
+            "start": "2026-01-08T20:00:00Z",
+            "end": "2026-01-08T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-09-03T20:00:00Z",
+            "closes_at": "2026-01-08T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-26",
+              "label": "Balcony",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9051",
+      "title": "Electric Synth Set #11",
+      "channel": "partner",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-111",
+          "window": {
+            "start": "2027-09-10T20:00:00Z",
+            "end": "2027-09-10T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-08-09T20:00:00Z",
+            "closes_at": "2027-09-10T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-27",
+              "label": "Balcony",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-28",
+              "label": "Stalls",
+              "price_cents": 1700,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-112",
+          "window": {
+            "start": "2027-09-11T20:00:00Z",
+            "end": "2027-09-11T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-11T20:00:00Z",
+            "closes_at": "2027-09-11T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-29",
+              "label": "Stalls",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-30",
+              "label": "Front Row",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-31",
+              "label": "Balcony",
+              "price_cents": 6100,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-113",
+          "window": {
+            "start": "2027-09-12T20:00:00Z",
+            "end": "2027-09-12T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-23T20:00:00Z",
+            "closes_at": "2027-09-12T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-32",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-33",
+              "label": "VIP",
+              "price_cents": 5300,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-34",
+              "label": "Front Row",
+              "price_cents": 6900,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9052",
+      "title": "Solar Synth Set #12",
+      "channel": "partner",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-121",
+          "window": {
+            "start": "2026-03-18T18:00:00Z",
+            "end": "2026-03-18T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-02-08T18:00:00Z",
+            "closes_at": "2026-03-18T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-35",
+              "label": "General",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-36",
+              "label": "Stalls",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9053",
+      "title": "Solar Food Tasting #13",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-131",
+          "window": {
+            "start": "2027-02-25T19:00:00Z",
+            "end": "2027-02-25T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-14T19:00:00Z",
+            "closes_at": "2027-02-25T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-37",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-38",
+              "label": "Front Row",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-132",
+          "window": {
+            "start": "2027-02-26T19:00:00Z",
+            "end": "2027-02-26T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-26T19:00:00Z",
+            "closes_at": "2027-02-26T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-39",
+              "label": "Stalls",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9054",
+      "title": "Solstice Chamber Ensemble #14",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-141",
+          "window": {
+            "start": "2026-09-17T18:00:00Z",
+            "end": "2026-09-17T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-07T18:00:00Z",
+            "closes_at": "2026-09-17T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-40",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-41",
+              "label": "Front Row",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-42",
+              "label": "Balcony",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9055",
+      "title": "Coastal Vinyl Night #15",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-151",
+          "window": {
+            "start": "2027-02-08T20:00:00Z",
+            "end": "2027-02-08T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-04T20:00:00Z",
+            "closes_at": "2027-02-08T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-43",
+              "label": "Front Row",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-44",
+              "label": "VIP",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-45",
+              "label": "General",
+              "price_cents": 3200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9056",
+      "title": "Nordic Jazz Session #16",
+      "channel": "partner",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-161",
+          "window": {
+            "start": "2027-07-02T19:00:00Z",
+            "end": "2027-07-02T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-03-29T19:00:00Z",
+            "closes_at": "2027-07-02T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-46",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9057",
+      "title": "Midnight Food Tasting #17",
+      "channel": "partner",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-171",
+          "window": {
+            "start": "2027-10-01T18:00:00Z",
+            "end": "2027-10-01T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-09T18:00:00Z",
+            "closes_at": "2027-10-01T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-47",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-48",
+              "label": "Front Row",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-49",
+              "label": "General",
+              "price_cents": 5400,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9058",
+      "title": "Nordic Stand-Up Showcase #18",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-181",
+          "window": {
+            "start": "2027-08-04T18:00:00Z",
+            "end": "2027-08-04T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-04-28T18:00:00Z",
+            "closes_at": "2027-08-04T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-50",
+              "label": "Stalls",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-51",
+              "label": "Balcony",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-182",
+          "window": {
+            "start": "2027-08-05T18:00:00Z",
+            "end": "2027-08-05T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-03-22T18:00:00Z",
+            "closes_at": "2027-08-05T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-52",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-53",
+              "label": "General",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9059",
+      "title": "Midnight Synth Set #19",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-191",
+          "window": {
+            "start": "2026-08-08T20:00:00Z",
+            "end": "2026-08-08T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-04-13T20:00:00Z",
+            "closes_at": "2026-08-08T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-54",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-55",
+              "label": "VIP",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9060",
+      "title": "Acoustic Jazz Session #20",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-201",
+          "window": {
+            "start": "2026-09-30T19:00:00Z",
+            "end": "2026-09-30T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-06T19:00:00Z",
+            "closes_at": "2026-09-30T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-56",
+              "label": "Front Row",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-57",
+              "label": "General",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-202",
+          "window": {
+            "start": "2026-10-01T19:00:00Z",
+            "end": "2026-10-01T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-18T19:00:00Z",
+            "closes_at": "2026-10-01T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-58",
+              "label": "Stalls",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-59",
+              "label": "VIP",
+              "price_cents": 1700,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-60",
+              "label": "General",
+              "price_cents": 2800,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9061",
+      "title": "Coastal Stand-Up Showcase #21",
+      "channel": "partner",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-211",
+          "window": {
+            "start": "2027-02-25T22:00:00Z",
+            "end": "2027-02-26T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-07T22:00:00Z",
+            "closes_at": "2027-02-25T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-61",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-212",
+          "window": {
+            "start": "2027-02-26T22:00:00Z",
+            "end": "2027-02-26T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-25T22:00:00Z",
+            "closes_at": "2027-02-26T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-62",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-63",
+              "label": "Balcony",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9062",
+      "title": "Coastal Indie Live #22",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-221",
+          "window": {
+            "start": "2026-08-26T19:00:00Z",
+            "end": "2026-08-26T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-04T19:00:00Z",
+            "closes_at": "2026-08-26T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-64",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-65",
+              "label": "General",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9063",
+      "title": "Velvet Design Talk #23",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-231",
+          "window": {
+            "start": "2026-09-29T19:00:00Z",
+            "end": "2026-09-29T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-28T19:00:00Z",
+            "closes_at": "2026-09-29T18:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-66",
+              "label": "VIP",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-67",
+              "label": "Balcony",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-68",
+              "label": "Front Row",
+              "price_cents": 4600,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-232",
+          "window": {
+            "start": "2026-09-30T19:00:00Z",
+            "end": "2026-09-30T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-02T19:00:00Z",
+            "closes_at": "2026-09-30T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-69",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-70",
+              "label": "Stalls",
+              "price_cents": 4700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-71",
+              "label": "VIP",
+              "price_cents": 5900,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9064",
+      "title": "Midnight Film Screening #24",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-241",
+          "window": {
+            "start": "2026-12-05T21:00:00Z",
+            "end": "2026-12-06T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-29T21:00:00Z",
+            "closes_at": "2026-12-05T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-72",
+              "label": "VIP",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-242",
+          "window": {
+            "start": "2026-12-06T21:00:00Z",
+            "end": "2026-12-07T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-29T21:00:00Z",
+            "closes_at": "2026-12-06T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-73",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9065",
+      "title": "Solar Food Tasting #25",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-251",
+          "window": {
+            "start": "2027-04-02T19:00:00Z",
+            "end": "2027-04-02T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-02T19:00:00Z",
+            "closes_at": "2027-04-02T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-74",
+              "label": "Stalls",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-75",
+              "label": "General",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-76",
+              "label": "Front Row",
+              "price_cents": 4600,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9066",
+      "title": "Acoustic Jazz Session #26",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-261",
+          "window": {
+            "start": "2026-03-20T21:00:00Z",
+            "end": "2026-03-20T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-10-28T21:00:00Z",
+            "closes_at": "2026-03-20T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-77",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-262",
+          "window": {
+            "start": "2026-03-21T21:00:00Z",
+            "end": "2026-03-21T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-28T21:00:00Z",
+            "closes_at": "2026-03-21T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-78",
+              "label": "VIP",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9067",
+      "title": "Velvet Poetry Slam #27",
+      "channel": "partner",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-271",
+          "window": {
+            "start": "2026-05-09T21:00:00Z",
+            "end": "2026-05-09T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-28T21:00:00Z",
+            "closes_at": "2026-05-09T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-79",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-80",
+              "label": "Balcony",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-81",
+              "label": "Stalls",
+              "price_cents": 5900,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9068",
+      "title": "Urban Synth Set #28",
+      "channel": "private",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-281",
+          "window": {
+            "start": "2027-03-31T18:00:00Z",
+            "end": "2027-03-31T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-24T18:00:00Z",
+            "closes_at": "2027-03-31T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-82",
+              "label": "Balcony",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-83",
+              "label": "General",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9069",
+      "title": "Electric Indie Live #29",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-291",
+          "window": {
+            "start": "2027-07-14T21:00:00Z",
+            "end": "2027-07-14T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-07T21:00:00Z",
+            "closes_at": "2027-07-14T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-84",
+              "label": "VIP",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-85",
+              "label": "General",
+              "price_cents": 4700,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9070",
+      "title": "Analog Vinyl Night #30",
+      "channel": "private",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-301",
+          "window": {
+            "start": "2027-09-14T19:00:00Z",
+            "end": "2027-09-14T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-07-18T19:00:00Z",
+            "closes_at": "2027-09-14T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-86",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-87",
+              "label": "VIP",
+              "price_cents": 3800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-302",
+          "window": {
+            "start": "2027-09-15T19:00:00Z",
+            "end": "2027-09-15T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-05-29T19:00:00Z",
+            "closes_at": "2027-09-15T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-88",
+              "label": "Front Row",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-89",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9071",
+      "title": "Acoustic Film Screening #31",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-311",
+          "window": {
+            "start": "2026-12-05T20:00:00Z",
+            "end": "2026-12-05T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-01T20:00:00Z",
+            "closes_at": "2026-12-05T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-90",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-91",
+              "label": "General",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9072",
+      "title": "Coastal Stand-Up Showcase #32",
+      "channel": "private",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-321",
+          "window": {
+            "start": "2026-02-05T19:00:00Z",
+            "end": "2026-02-05T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-09-21T19:00:00Z",
+            "closes_at": "2026-02-05T18:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-92",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9073",
+      "title": "Midnight Food Tasting #33",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-331",
+          "window": {
+            "start": "2027-01-17T19:00:00Z",
+            "end": "2027-01-17T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-02T19:00:00Z",
+            "closes_at": "2027-01-17T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-93",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-94",
+              "label": "Stalls",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-95",
+              "label": "VIP",
+              "price_cents": 3100,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-332",
+          "window": {
+            "start": "2027-01-18T19:00:00Z",
+            "end": "2027-01-18T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-22T19:00:00Z",
+            "closes_at": "2027-01-18T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-96",
+              "label": "General",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9074",
+      "title": "Acoustic Design Talk #34",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-341",
+          "window": {
+            "start": "2026-03-16T22:00:00Z",
+            "end": "2026-03-17T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-02T22:00:00Z",
+            "closes_at": "2026-03-16T21:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-97",
+              "label": "VIP",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-98",
+              "label": "General",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-342",
+          "window": {
+            "start": "2026-03-17T22:00:00Z",
+            "end": "2026-03-17T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-22T22:00:00Z",
+            "closes_at": "2026-03-17T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-99",
+              "label": "Balcony",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-100",
+              "label": "VIP",
+              "price_cents": 4300,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-101",
+              "label": "Stalls",
+              "price_cents": 5900,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9075",
+      "title": "Coastal Poetry Slam #35",
+      "channel": "partner",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-351",
+          "window": {
+            "start": "2026-12-15T18:00:00Z",
+            "end": "2026-12-15T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-30T18:00:00Z",
+            "closes_at": "2026-12-15T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-102",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-103",
+              "label": "Balcony",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-352",
+          "window": {
+            "start": "2026-12-16T18:00:00Z",
+            "end": "2026-12-16T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-11T18:00:00Z",
+            "closes_at": "2026-12-16T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-104",
+              "label": "Stalls",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9076",
+      "title": "Coastal Poetry Slam #36",
+      "channel": "private",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-361",
+          "window": {
+            "start": "2026-01-22T18:00:00Z",
+            "end": "2026-01-22T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-25T18:00:00Z",
+            "closes_at": "2026-01-22T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-105",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9077",
+      "title": "Velvet Design Talk #37",
+      "channel": "private",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-371",
+          "window": {
+            "start": "2026-12-31T21:00:00Z",
+            "end": "2026-12-31T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-23T21:00:00Z",
+            "closes_at": "2026-12-31T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-106",
+              "label": "Stalls",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9078",
+      "title": "Velvet Chamber Ensemble #38",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-381",
+          "window": {
+            "start": "2026-10-15T22:00:00Z",
+            "end": "2026-10-16T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-01T22:00:00Z",
+            "closes_at": "2026-10-15T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-107",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-382",
+          "window": {
+            "start": "2026-10-16T22:00:00Z",
+            "end": "2026-10-16T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-09T22:00:00Z",
+            "closes_at": "2026-10-16T21:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-108",
+              "label": "Stalls",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-109",
+              "label": "Balcony",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-110",
+              "label": "General",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9079",
+      "title": "Acoustic Food Tasting #39",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-391",
+          "window": {
+            "start": "2026-12-19T19:00:00Z",
+            "end": "2026-12-19T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-18T19:00:00Z",
+            "closes_at": "2026-12-19T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-111",
+              "label": "General",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-112",
+              "label": "Front Row",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9080",
+      "title": "Electric Food Tasting #40",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-401",
+          "window": {
+            "start": "2026-05-06T22:00:00Z",
+            "end": "2026-05-07T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-19T22:00:00Z",
+            "closes_at": "2026-05-06T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-113",
+              "label": "Stalls",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-114",
+              "label": "VIP",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-115",
+              "label": "Front Row",
+              "price_cents": 5500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-402",
+          "window": {
+            "start": "2026-05-07T22:00:00Z",
+            "end": "2026-05-08T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-03-26T22:00:00Z",
+            "closes_at": "2026-05-07T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-116",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-403",
+          "window": {
+            "start": "2026-05-08T22:00:00Z",
+            "end": "2026-05-08T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-03-17T22:00:00Z",
+            "closes_at": "2026-05-08T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-117",
+              "label": "General",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9081",
+      "title": "Solar Poetry Slam #41",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-411",
+          "window": {
+            "start": "2026-10-21T21:00:00Z",
+            "end": "2026-10-21T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-26T21:00:00Z",
+            "closes_at": "2026-10-21T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-118",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-119",
+              "label": "Stalls",
+              "price_cents": 4300,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9082",
+      "title": "Electric Film Screening #42",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-421",
+          "window": {
+            "start": "2026-06-23T20:00:00Z",
+            "end": "2026-06-23T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-02-18T20:00:00Z",
+            "closes_at": "2026-06-23T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-120",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-121",
+              "label": "General",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9083",
+      "title": "Velvet Synth Set #43",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-431",
+          "window": {
+            "start": "2026-02-14T21:00:00Z",
+            "end": "2026-02-15T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-05T21:00:00Z",
+            "closes_at": "2026-02-14T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-122",
+              "label": "General",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9084",
+      "title": "Urban Food Tasting #44",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-441",
+          "window": {
+            "start": "2027-11-03T21:00:00Z",
+            "end": "2027-11-03T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-09-11T21:00:00Z",
+            "closes_at": "2027-11-03T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-123",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-124",
+              "label": "General",
+              "price_cents": 5700,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9085",
+      "title": "Midnight Chamber Ensemble #45",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-451",
+          "window": {
+            "start": "2026-10-27T21:00:00Z",
+            "end": "2026-10-28T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-23T21:00:00Z",
+            "closes_at": "2026-10-27T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-125",
+              "label": "Balcony",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-126",
+              "label": "Front Row",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-452",
+          "window": {
+            "start": "2026-10-28T21:00:00Z",
+            "end": "2026-10-29T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-31T21:00:00Z",
+            "closes_at": "2026-10-28T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-127",
+              "label": "Front Row",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9086",
+      "title": "Solstice Jazz Session #46",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-461",
+          "window": {
+            "start": "2026-10-26T21:00:00Z",
+            "end": "2026-10-27T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-26T21:00:00Z",
+            "closes_at": "2026-10-26T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-128",
+              "label": "Front Row",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-129",
+              "label": "Stalls",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-130",
+              "label": "Balcony",
+              "price_cents": 4800,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9087",
+      "title": "Coastal Stand-Up Showcase #47",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-471",
+          "window": {
+            "start": "2026-06-11T21:00:00Z",
+            "end": "2026-06-12T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-04-05T21:00:00Z",
+            "closes_at": "2026-06-11T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-131",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-132",
+              "label": "Front Row",
+              "price_cents": 5300,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-472",
+          "window": {
+            "start": "2026-06-12T21:00:00Z",
+            "end": "2026-06-12T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-16T21:00:00Z",
+            "closes_at": "2026-06-12T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-133",
+              "label": "Stalls",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-134",
+              "label": "General",
+              "price_cents": 4700,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-135",
+              "label": "Front Row",
+              "price_cents": 5900,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9088",
+      "title": "Urban Food Tasting #48",
+      "channel": "private",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-481",
+          "window": {
+            "start": "2026-06-06T21:00:00Z",
+            "end": "2026-06-07T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-03-07T21:00:00Z",
+            "closes_at": "2026-06-06T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-136",
+              "label": "Front Row",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-137",
+              "label": "VIP",
+              "price_cents": 3800,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-138",
+              "label": "Stalls",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9089",
+      "title": "Analog Jazz Session #49",
+      "channel": "private",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-491",
+          "window": {
+            "start": "2027-01-30T21:00:00Z",
+            "end": "2027-01-31T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-21T21:00:00Z",
+            "closes_at": "2027-01-30T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-139",
+              "label": "VIP",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9090",
+      "title": "Solar Design Talk #50",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-501",
+          "window": {
+            "start": "2027-03-31T18:00:00Z",
+            "end": "2027-03-31T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-05T18:00:00Z",
+            "closes_at": "2027-03-31T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-140",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-141",
+              "label": "VIP",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-142",
+              "label": "Balcony",
+              "price_cents": 4800,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-502",
+          "window": {
+            "start": "2027-04-01T18:00:00Z",
+            "end": "2027-04-01T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-13T18:00:00Z",
+            "closes_at": "2027-04-01T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-143",
+              "label": "Front Row",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-144",
+              "label": "VIP",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-145",
+              "label": "Stalls",
+              "price_cents": 6900,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9091",
+      "title": "Midnight Vinyl Night #51",
+      "channel": "private",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-511",
+          "window": {
+            "start": "2026-04-17T21:00:00Z",
+            "end": "2026-04-17T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-20T21:00:00Z",
+            "closes_at": "2026-04-17T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-146",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-512",
+          "window": {
+            "start": "2026-04-18T21:00:00Z",
+            "end": "2026-04-18T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-31T21:00:00Z",
+            "closes_at": "2026-04-18T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-147",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9092",
+      "title": "Electric Stand-Up Showcase #52",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-521",
+          "window": {
+            "start": "2026-09-08T21:00:00Z",
+            "end": "2026-09-09T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-22T21:00:00Z",
+            "closes_at": "2026-09-08T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-148",
+              "label": "Balcony",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-149",
+              "label": "VIP",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-150",
+              "label": "Stalls",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-522",
+          "window": {
+            "start": "2026-09-09T21:00:00Z",
+            "end": "2026-09-10T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-03T21:00:00Z",
+            "closes_at": "2026-09-09T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-151",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-152",
+              "label": "VIP",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9093",
+      "title": "Coastal Vinyl Night #53",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-531",
+          "window": {
+            "start": "2026-11-03T18:00:00Z",
+            "end": "2026-11-03T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-15T18:00:00Z",
+            "closes_at": "2026-11-03T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-153",
+              "label": "General",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-154",
+              "label": "VIP",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-155",
+              "label": "Stalls",
+              "price_cents": 4600,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9094",
+      "title": "Electric Stand-Up Showcase #54",
+      "channel": "private",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-541",
+          "window": {
+            "start": "2027-04-01T18:00:00Z",
+            "end": "2027-04-01T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-15T18:00:00Z",
+            "closes_at": "2027-04-01T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-156",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9095",
+      "title": "Coastal Chamber Ensemble #55",
+      "channel": "partner",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-551",
+          "window": {
+            "start": "2027-01-14T22:00:00Z",
+            "end": "2027-01-15T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-21T22:00:00Z",
+            "closes_at": "2027-01-14T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-157",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-552",
+          "window": {
+            "start": "2027-01-15T22:00:00Z",
+            "end": "2027-01-16T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-05T22:00:00Z",
+            "closes_at": "2027-01-15T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-158",
+              "label": "Stalls",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9096",
+      "title": "Nordic Stand-Up Showcase #56",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-561",
+          "window": {
+            "start": "2027-07-08T18:00:00Z",
+            "end": "2027-07-08T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-04-22T18:00:00Z",
+            "closes_at": "2027-07-08T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-159",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-160",
+              "label": "VIP",
+              "price_cents": 3800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-161",
+              "label": "Front Row",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9097",
+      "title": "Velvet Design Talk #57",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-571",
+          "window": {
+            "start": "2027-10-17T21:00:00Z",
+            "end": "2027-10-18T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-08-10T21:00:00Z",
+            "closes_at": "2027-10-17T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-162",
+              "label": "Stalls",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-572",
+          "window": {
+            "start": "2027-10-18T21:00:00Z",
+            "end": "2027-10-18T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-09-04T21:00:00Z",
+            "closes_at": "2027-10-18T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-163",
+              "label": "Stalls",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-164",
+              "label": "VIP",
+              "price_cents": 3800,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-165",
+              "label": "Front Row",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9098",
+      "title": "Solar Vinyl Night #58",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-581",
+          "window": {
+            "start": "2026-08-15T21:00:00Z",
+            "end": "2026-08-15T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-16T21:00:00Z",
+            "closes_at": "2026-08-15T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-166",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-582",
+          "window": {
+            "start": "2026-08-16T21:00:00Z",
+            "end": "2026-08-16T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-23T21:00:00Z",
+            "closes_at": "2026-08-16T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-167",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-168",
+              "label": "Stalls",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9099",
+      "title": "Solar Indie Live #59",
+      "channel": "partner",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-591",
+          "window": {
+            "start": "2026-08-14T19:00:00Z",
+            "end": "2026-08-14T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-04-07T19:00:00Z",
+            "closes_at": "2026-08-14T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-169",
+              "label": "General",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-170",
+              "label": "Balcony",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-171",
+              "label": "Front Row",
+              "price_cents": 2800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9100",
+      "title": "Acoustic Design Talk #60",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-601",
+          "window": {
+            "start": "2026-01-21T19:00:00Z",
+            "end": "2026-01-21T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-16T19:00:00Z",
+            "closes_at": "2026-01-21T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-172",
+              "label": "Front Row",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-173",
+              "label": "General",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9101",
+      "title": "Solar Stand-Up Showcase #61",
+      "channel": "partner",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-611",
+          "window": {
+            "start": "2027-09-26T18:00:00Z",
+            "end": "2027-09-26T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-05-19T18:00:00Z",
+            "closes_at": "2027-09-26T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-174",
+              "label": "Front Row",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-175",
+              "label": "Balcony",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-176",
+              "label": "Stalls",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9102",
+      "title": "Solstice Stand-Up Showcase #62",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-621",
+          "window": {
+            "start": "2026-03-13T19:00:00Z",
+            "end": "2026-03-13T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-24T19:00:00Z",
+            "closes_at": "2026-03-13T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-177",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-178",
+              "label": "VIP",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-179",
+              "label": "Front Row",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-622",
+          "window": {
+            "start": "2026-03-14T19:00:00Z",
+            "end": "2026-03-14T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-10-23T19:00:00Z",
+            "closes_at": "2026-03-14T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-180",
+              "label": "Stalls",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-181",
+              "label": "VIP",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-182",
+              "label": "Front Row",
+              "price_cents": 5200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9103",
+      "title": "Midnight Design Talk #63",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-631",
+          "window": {
+            "start": "2027-01-23T19:00:00Z",
+            "end": "2027-01-23T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-28T19:00:00Z",
+            "closes_at": "2027-01-23T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-183",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-632",
+          "window": {
+            "start": "2027-01-24T19:00:00Z",
+            "end": "2027-01-24T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-22T19:00:00Z",
+            "closes_at": "2027-01-24T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-184",
+              "label": "Front Row",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9104",
+      "title": "Midnight Vinyl Night #64",
+      "channel": "private",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-641",
+          "window": {
+            "start": "2027-03-14T18:00:00Z",
+            "end": "2027-03-14T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-28T18:00:00Z",
+            "closes_at": "2027-03-14T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-185",
+              "label": "Front Row",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-642",
+          "window": {
+            "start": "2027-03-15T18:00:00Z",
+            "end": "2027-03-15T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-16T18:00:00Z",
+            "closes_at": "2027-03-15T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-186",
+              "label": "Front Row",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-187",
+              "label": "Balcony",
+              "price_cents": 2300,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-643",
+          "window": {
+            "start": "2027-03-16T18:00:00Z",
+            "end": "2027-03-16T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-08T18:00:00Z",
+            "closes_at": "2027-03-16T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-188",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-189",
+              "label": "General",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-190",
+              "label": "Balcony",
+              "price_cents": 4900,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9105",
+      "title": "Nordic Jazz Session #65",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-651",
+          "window": {
+            "start": "2027-02-19T18:00:00Z",
+            "end": "2027-02-19T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-18T18:00:00Z",
+            "closes_at": "2027-02-19T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-191",
+              "label": "General",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9106",
+      "title": "Solstice Design Talk #66",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-661",
+          "window": {
+            "start": "2026-12-03T22:00:00Z",
+            "end": "2026-12-04T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-24T22:00:00Z",
+            "closes_at": "2026-12-03T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-192",
+              "label": "Stalls",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9107",
+      "title": "Solstice Vinyl Night #67",
+      "channel": "partner",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-671",
+          "window": {
+            "start": "2026-10-11T19:00:00Z",
+            "end": "2026-10-11T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-28T19:00:00Z",
+            "closes_at": "2026-10-11T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-193",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9108",
+      "title": "Coastal Vinyl Night #68",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-681",
+          "window": {
+            "start": "2026-11-09T19:00:00Z",
+            "end": "2026-11-09T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-05T19:00:00Z",
+            "closes_at": "2026-11-09T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-194",
+              "label": "General",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-195",
+              "label": "Front Row",
+              "price_cents": 5300,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9109",
+      "title": "Velvet Indie Live #69",
+      "channel": "partner",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-691",
+          "window": {
+            "start": "2027-01-02T18:00:00Z",
+            "end": "2027-01-02T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-15T18:00:00Z",
+            "closes_at": "2027-01-02T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-196",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-197",
+              "label": "VIP",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-692",
+          "window": {
+            "start": "2027-01-03T18:00:00Z",
+            "end": "2027-01-03T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-09-05T18:00:00Z",
+            "closes_at": "2027-01-03T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-198",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-199",
+              "label": "VIP",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9110",
+      "title": "Nordic Stand-Up Showcase #70",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-701",
+          "window": {
+            "start": "2027-08-31T21:00:00Z",
+            "end": "2027-09-01T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-07-22T21:00:00Z",
+            "closes_at": "2027-08-31T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-200",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-201",
+              "label": "Stalls",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9111",
+      "title": "Velvet Indie Live #71",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-711",
+          "window": {
+            "start": "2027-10-27T19:00:00Z",
+            "end": "2027-10-27T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-09-14T19:00:00Z",
+            "closes_at": "2027-10-27T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-202",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9112",
+      "title": "Solstice Poetry Slam #72",
+      "channel": "partner",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-721",
+          "window": {
+            "start": "2027-04-09T22:00:00Z",
+            "end": "2027-04-10T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-19T22:00:00Z",
+            "closes_at": "2027-04-09T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-203",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-204",
+              "label": "Stalls",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-722",
+          "window": {
+            "start": "2027-04-10T22:00:00Z",
+            "end": "2027-04-11T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-30T22:00:00Z",
+            "closes_at": "2027-04-10T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-205",
+              "label": "Balcony",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9113",
+      "title": "Solstice Jazz Session #73",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-731",
+          "window": {
+            "start": "2026-03-24T18:00:00Z",
+            "end": "2026-03-24T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-08T18:00:00Z",
+            "closes_at": "2026-03-24T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-206",
+              "label": "Front Row",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-207",
+              "label": "General",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-732",
+          "window": {
+            "start": "2026-03-25T18:00:00Z",
+            "end": "2026-03-25T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-02-16T18:00:00Z",
+            "closes_at": "2026-03-25T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-208",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-209",
+              "label": "Stalls",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9114",
+      "title": "Velvet Synth Set #74",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-741",
+          "window": {
+            "start": "2026-10-21T21:00:00Z",
+            "end": "2026-10-21T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-14T21:00:00Z",
+            "closes_at": "2026-10-21T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-210",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-211",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-212",
+              "label": "Front Row",
+              "price_cents": 5400,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9115",
+      "title": "Solar Chamber Ensemble #75",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-751",
+          "window": {
+            "start": "2026-05-29T20:00:00Z",
+            "end": "2026-05-29T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-02-05T20:00:00Z",
+            "closes_at": "2026-05-29T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-213",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-214",
+              "label": "General",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9116",
+      "title": "Velvet Stand-Up Showcase #76",
+      "channel": "private",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-761",
+          "window": {
+            "start": "2027-01-10T18:00:00Z",
+            "end": "2027-01-10T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-02T18:00:00Z",
+            "closes_at": "2027-01-10T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-215",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9117",
+      "title": "Electric Chamber Ensemble #77",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-771",
+          "window": {
+            "start": "2026-04-18T22:00:00Z",
+            "end": "2026-04-19T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-03T22:00:00Z",
+            "closes_at": "2026-04-18T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-216",
+              "label": "General",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-217",
+              "label": "Balcony",
+              "price_cents": 2600,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-218",
+              "label": "VIP",
+              "price_cents": 3400,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-772",
+          "window": {
+            "start": "2026-04-19T22:00:00Z",
+            "end": "2026-04-20T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-03-15T22:00:00Z",
+            "closes_at": "2026-04-19T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-219",
+              "label": "Stalls",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-220",
+              "label": "VIP",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-221",
+              "label": "Balcony",
+              "price_cents": 5500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9118",
+      "title": "Nordic Food Tasting #78",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-781",
+          "window": {
+            "start": "2027-01-31T22:00:00Z",
+            "end": "2027-02-01T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-09T22:00:00Z",
+            "closes_at": "2027-01-31T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-222",
+              "label": "Front Row",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-782",
+          "window": {
+            "start": "2027-02-01T22:00:00Z",
+            "end": "2027-02-02T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-02T22:00:00Z",
+            "closes_at": "2027-02-01T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-223",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-224",
+              "label": "Front Row",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-225",
+              "label": "Stalls",
+              "price_cents": 3100,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9119",
+      "title": "Midnight Indie Live #79",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-791",
+          "window": {
+            "start": "2026-02-01T21:00:00Z",
+            "end": "2026-02-01T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-13T21:00:00Z",
+            "closes_at": "2026-02-01T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-226",
+              "label": "VIP",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-792",
+          "window": {
+            "start": "2026-02-02T21:00:00Z",
+            "end": "2026-02-02T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-24T21:00:00Z",
+            "closes_at": "2026-02-02T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-227",
+              "label": "Balcony",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-228",
+              "label": "Stalls",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-229",
+              "label": "General",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9120",
+      "title": "Solar Jazz Session #80",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-801",
+          "window": {
+            "start": "2026-06-07T22:00:00Z",
+            "end": "2026-06-08T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-02-20T22:00:00Z",
+            "closes_at": "2026-06-07T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-230",
+              "label": "Balcony",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9121",
+      "title": "Acoustic Indie Live #81",
+      "channel": "private",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-811",
+          "window": {
+            "start": "2027-04-18T18:00:00Z",
+            "end": "2027-04-18T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-02T18:00:00Z",
+            "closes_at": "2027-04-18T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-231",
+              "label": "Front Row",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-232",
+              "label": "General",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-233",
+              "label": "Balcony",
+              "price_cents": 4600,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-812",
+          "window": {
+            "start": "2027-04-19T18:00:00Z",
+            "end": "2027-04-19T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-26T18:00:00Z",
+            "closes_at": "2027-04-19T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-234",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-235",
+              "label": "Balcony",
+              "price_cents": 1700,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-236",
+              "label": "Front Row",
+              "price_cents": 4200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9122",
+      "title": "Urban Jazz Session #82",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-821",
+          "window": {
+            "start": "2027-11-08T18:00:00Z",
+            "end": "2027-11-08T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-07-07T18:00:00Z",
+            "closes_at": "2027-11-08T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-237",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9123",
+      "title": "Electric Poetry Slam #83",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-831",
+          "window": {
+            "start": "2026-05-23T18:00:00Z",
+            "end": "2026-05-23T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-14T18:00:00Z",
+            "closes_at": "2026-05-23T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-238",
+              "label": "Balcony",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-832",
+          "window": {
+            "start": "2026-05-24T18:00:00Z",
+            "end": "2026-05-24T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-03-15T18:00:00Z",
+            "closes_at": "2026-05-24T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-239",
+              "label": "VIP",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-240",
+              "label": "Front Row",
+              "price_cents": 2400,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-241",
+              "label": "Stalls",
+              "price_cents": 3600,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9124",
+      "title": "Midnight Design Talk #84",
+      "channel": "public",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-841",
+          "window": {
+            "start": "2027-02-04T20:00:00Z",
+            "end": "2027-02-04T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-11-03T20:00:00Z",
+            "closes_at": "2027-02-04T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-242",
+              "label": "Front Row",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-243",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-842",
+          "window": {
+            "start": "2027-02-05T20:00:00Z",
+            "end": "2027-02-05T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-29T20:00:00Z",
+            "closes_at": "2027-02-05T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-244",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9125",
+      "title": "Solstice Food Tasting #85",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-851",
+          "window": {
+            "start": "2027-04-04T20:00:00Z",
+            "end": "2027-04-04T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-02-28T20:00:00Z",
+            "closes_at": "2027-04-04T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-245",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-246",
+              "label": "VIP",
+              "price_cents": 4000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9126",
+      "title": "Velvet Chamber Ensemble #86",
+      "channel": "public",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-861",
+          "window": {
+            "start": "2027-03-29T18:00:00Z",
+            "end": "2027-03-29T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-02-19T18:00:00Z",
+            "closes_at": "2027-03-29T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-247",
+              "label": "Balcony",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-248",
+              "label": "Front Row",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-249",
+              "label": "Stalls",
+              "price_cents": 3600,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-862",
+          "window": {
+            "start": "2027-03-30T18:00:00Z",
+            "end": "2027-03-30T19:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-17T18:00:00Z",
+            "closes_at": "2027-03-30T17:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-250",
+              "label": "VIP",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-251",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9127",
+      "title": "Electric Poetry Slam #87",
+      "channel": "public",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-871",
+          "window": {
+            "start": "2026-05-05T20:00:00Z",
+            "end": "2026-05-05T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-05T20:00:00Z",
+            "closes_at": "2026-05-05T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-252",
+              "label": "Balcony",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-253",
+              "label": "VIP",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-254",
+              "label": "General",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-872",
+          "window": {
+            "start": "2026-05-06T20:00:00Z",
+            "end": "2026-05-06T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-19T20:00:00Z",
+            "closes_at": "2026-05-06T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-255",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-256",
+              "label": "General",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-257",
+              "label": "Front Row",
+              "price_cents": 4100,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-873",
+          "window": {
+            "start": "2026-05-07T20:00:00Z",
+            "end": "2026-05-07T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-27T20:00:00Z",
+            "closes_at": "2026-05-07T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-258",
+              "label": "General",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-259",
+              "label": "Balcony",
+              "price_cents": 3800,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9128",
+      "title": "Midnight Stand-Up Showcase #88",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-881",
+          "window": {
+            "start": "2027-05-10T22:00:00Z",
+            "end": "2027-05-11T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-02T22:00:00Z",
+            "closes_at": "2027-05-10T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-260",
+              "label": "General",
+              "price_cents": 1500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-261",
+              "label": "Stalls",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-262",
+              "label": "VIP",
+              "price_cents": 3100,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-882",
+          "window": {
+            "start": "2027-05-11T22:00:00Z",
+            "end": "2027-05-12T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-02-06T22:00:00Z",
+            "closes_at": "2027-05-11T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-263",
+              "label": "General",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-883",
+          "window": {
+            "start": "2027-05-12T22:00:00Z",
+            "end": "2027-05-12T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-03-02T22:00:00Z",
+            "closes_at": "2027-05-12T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-264",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9129",
+      "title": "Coastal Synth Set #89",
+      "channel": "public",
+      "venue": {
+        "name": "Sala Mirador",
+        "city": "Valencia"
+      },
+      "sessions": [
+        {
+          "id": "ses-891",
+          "window": {
+            "start": "2027-09-26T22:00:00Z",
+            "end": "2027-09-26T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-06-24T22:00:00Z",
+            "closes_at": "2027-09-26T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-265",
+              "label": "Front Row",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-266",
+              "label": "Stalls",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-267",
+              "label": "General",
+              "price_cents": 5400,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-892",
+          "window": {
+            "start": "2027-09-27T22:00:00Z",
+            "end": "2027-09-27T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-05-22T22:00:00Z",
+            "closes_at": "2027-09-27T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-268",
+              "label": "General",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-269",
+              "label": "VIP",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-270",
+              "label": "Balcony",
+              "price_cents": 5500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9130",
+      "title": "Solstice Stand-Up Showcase #90",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-901",
+          "window": {
+            "start": "2027-03-06T21:00:00Z",
+            "end": "2027-03-06T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-01-09T21:00:00Z",
+            "closes_at": "2027-03-06T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-271",
+              "label": "Balcony",
+              "price_cents": 3000,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9131",
+      "title": "Electric Design Talk #91",
+      "channel": "partner",
+      "venue": {
+        "name": "Centro Sur",
+        "city": "Seville"
+      },
+      "sessions": [
+        {
+          "id": "ses-911",
+          "window": {
+            "start": "2026-09-09T21:00:00Z",
+            "end": "2026-09-09T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-07T21:00:00Z",
+            "closes_at": "2026-09-09T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-272",
+              "label": "General",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9132",
+      "title": "Solar Vinyl Night #92",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-921",
+          "window": {
+            "start": "2027-08-19T20:00:00Z",
+            "end": "2027-08-19T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-04-14T20:00:00Z",
+            "closes_at": "2027-08-19T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-273",
+              "label": "VIP",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-274",
+              "label": "Front Row",
+              "price_cents": 6000,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-275",
+              "label": "Stalls",
+              "price_cents": 7500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-922",
+          "window": {
+            "start": "2027-08-20T20:00:00Z",
+            "end": "2027-08-20T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-05-08T20:00:00Z",
+            "closes_at": "2027-08-20T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-276",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9133",
+      "title": "Velvet Jazz Session #93",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-931",
+          "window": {
+            "start": "2026-10-02T20:00:00Z",
+            "end": "2026-10-02T22:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-07-18T20:00:00Z",
+            "closes_at": "2026-10-02T19:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-277",
+              "label": "Front Row",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9134",
+      "title": "Urban Stand-Up Showcase #94",
+      "channel": "partner",
+      "venue": {
+        "name": "Pavilion Est",
+        "city": "Bilbao"
+      },
+      "sessions": [
+        {
+          "id": "ses-941",
+          "window": {
+            "start": "2027-07-22T20:00:00Z",
+            "end": "2027-07-22T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-03-27T20:00:00Z",
+            "closes_at": "2027-07-22T19:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-278",
+              "label": "General",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9135",
+      "title": "Velvet Design Talk #95",
+      "channel": "public",
+      "venue": {
+        "name": "Ateneo Mar",
+        "city": "Malaga"
+      },
+      "sessions": [
+        {
+          "id": "ses-951",
+          "window": {
+            "start": "2027-06-10T21:00:00Z",
+            "end": "2027-06-11T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2027-05-06T21:00:00Z",
+            "closes_at": "2027-06-10T20:30:00Z",
+            "status": "sold_out"
+          },
+          "tiers": [
+            {
+              "id": "t-279",
+              "label": "Balcony",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9136",
+      "title": "Solar Synth Set #96",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-961",
+          "window": {
+            "start": "2026-11-27T19:00:00Z",
+            "end": "2026-11-27T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-11T19:00:00Z",
+            "closes_at": "2026-11-27T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-280",
+              "label": "Front Row",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-281",
+              "label": "Balcony",
+              "price_cents": 5000,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-962",
+          "window": {
+            "start": "2026-11-28T19:00:00Z",
+            "end": "2026-11-28T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-04T19:00:00Z",
+            "closes_at": "2026-11-28T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-282",
+              "label": "Front Row",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-283",
+              "label": "Balcony",
+              "price_cents": 2000,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-963",
+          "window": {
+            "start": "2026-11-29T19:00:00Z",
+            "end": "2026-11-29T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-08-17T19:00:00Z",
+            "closes_at": "2026-11-29T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-284",
+              "label": "Front Row",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-285",
+              "label": "VIP",
+              "price_cents": 2700,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-286",
+              "label": "General",
+              "price_cents": 3200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9137",
+      "title": "Nordic Vinyl Night #97",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-971",
+          "window": {
+            "start": "2027-03-01T22:00:00Z",
+            "end": "2027-03-02T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-10-05T22:00:00Z",
+            "closes_at": "2027-03-01T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-287",
+              "label": "General",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-288",
+              "label": "Stalls",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-289",
+              "label": "Balcony",
+              "price_cents": 5200,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-972",
+          "window": {
+            "start": "2027-03-02T22:00:00Z",
+            "end": "2027-03-02T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-12-04T22:00:00Z",
+            "closes_at": "2027-03-02T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-290",
+              "label": "Front Row",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-291",
+              "label": "Balcony",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9138",
+      "title": "Velvet Film Screening #98",
+      "channel": "public",
+      "venue": {
+        "name": "Teatro Central",
+        "city": "Madrid"
+      },
+      "sessions": [
+        {
+          "id": "ses-981",
+          "window": {
+            "start": "2026-08-05T21:00:00Z",
+            "end": "2026-08-05T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-06T21:00:00Z",
+            "closes_at": "2026-08-05T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-292",
+              "label": "Balcony",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-293",
+              "label": "Front Row",
+              "price_cents": 4300,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-294",
+              "label": "General",
+              "price_cents": 4500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        },
+        {
+          "id": "ses-982",
+          "window": {
+            "start": "2026-08-06T21:00:00Z",
+            "end": "2026-08-07T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-06-27T21:00:00Z",
+            "closes_at": "2026-08-06T20:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-295",
+              "label": "Balcony",
+              "price_cents": 2200,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-296",
+              "label": "VIP",
+              "price_cents": 3400,
+              "currency": "EUR",
+              "seats": 180,
+              "assigned_seating": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9139",
+      "title": "Urban Chamber Ensemble #99",
+      "channel": "partner",
+      "venue": {
+        "name": "Auditorium Nord",
+        "city": "Barcelona"
+      },
+      "sessions": [
+        {
+          "id": "ses-991",
+          "window": {
+            "start": "2026-09-07T19:00:00Z",
+            "end": "2026-09-07T20:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-15T19:00:00Z",
+            "closes_at": "2026-09-07T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-297",
+              "label": "Stalls",
+              "price_cents": 1200,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-992",
+          "window": {
+            "start": "2026-09-08T19:00:00Z",
+            "end": "2026-09-08T21:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-05-10T19:00:00Z",
+            "closes_at": "2026-09-08T18:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-298",
+              "label": "Stalls",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": true
+            },
+            {
+              "id": "t-299",
+              "label": "General",
+              "price_cents": 3300,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-300",
+              "label": "Balcony",
+              "price_cents": 3400,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "external_id": "evt-9140",
+      "title": "Nordic Film Screening #100",
+      "channel": "public",
+      "venue": {
+        "name": "Espacio Luma",
+        "city": "Zaragoza"
+      },
+      "sessions": [
+        {
+          "id": "ses-1001",
+          "window": {
+            "start": "2026-04-06T22:00:00Z",
+            "end": "2026-04-06T23:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-12-29T22:00:00Z",
+            "closes_at": "2026-04-06T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-301",
+              "label": "Stalls",
+              "price_cents": 3500,
+              "currency": "EUR",
+              "seats": 30,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-1002",
+          "window": {
+            "start": "2026-04-07T22:00:00Z",
+            "end": "2026-04-08T00:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2025-11-28T22:00:00Z",
+            "closes_at": "2026-04-07T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-302",
+              "label": "Balcony",
+              "price_cents": 2500,
+              "currency": "EUR",
+              "seats": 90,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-303",
+              "label": "General",
+              "price_cents": 3700,
+              "currency": "EUR",
+              "seats": 120,
+              "assigned_seating": false
+            },
+            {
+              "id": "t-304",
+              "label": "VIP",
+              "price_cents": 5500,
+              "currency": "EUR",
+              "seats": 60,
+              "assigned_seating": true
+            }
+          ]
+        },
+        {
+          "id": "ses-1003",
+          "window": {
+            "start": "2026-04-08T22:00:00Z",
+            "end": "2026-04-09T01:00:00Z"
+          },
+          "sales": {
+            "opens_at": "2026-01-09T22:00:00Z",
+            "closes_at": "2026-04-08T21:30:00Z",
+            "status": "available"
+          },
+          "tiers": [
+            {
+              "id": "t-305",
+              "label": "Balcony",
+              "price_cents": 1800,
+              "currency": "EUR",
+              "seats": 250,
+              "assigned_seating": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
