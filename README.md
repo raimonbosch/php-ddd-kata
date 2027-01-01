@@ -1,3 +1,13 @@
+# PHP DDD Events Kata
+
+## Exercise goals
+
+This project is a backend engineering kata designed to practice building a clean, high-throughput event search service in pure PHP (without a full-stack framework). Its main goals are:
+
+- **Sync and index an external catalog:** periodically fetch event listings from a simulated flaky provider API (JSON catalog with emulated latency and occasional 500 errors) and index them into Apache Solr, skipping unchanged events via in-memory content hashing.
+- **Serve fast date-range search queries:** expose a JSON `GET /search?from=...&to=...` endpoint backed by Redis caching and Solr.
+- **Apply DDD & clean architecture:** separate Domain, Application, and Infrastructure layers using value objects, builders, adapters, DTOs, and repository decorators.
+- **Benchmark and reason about scalability:** load-test the stack (`Caddy + PHP-FPM + Redis + Solr`) with a Python stress tester and analyze how to scale beyond the single-node bottleneck.
 
 ## Solution provided
 
