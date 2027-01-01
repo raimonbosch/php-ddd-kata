@@ -1,6 +1,6 @@
 # PHP DDD Events Kata
 
-## Exercise goals
+## Kata goals
 
 This project is a backend engineering kata designed to practice building a clean, high-throughput event search service in pure PHP (without a full-stack framework). Its main goals are:
 
